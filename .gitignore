@@ -13,3 +13,7 @@ __pycache__/
 *.pyc
 Thumbs.db
 .DS_Store
+
+# Gros WAV intermédiaires (la bande-son livrée est audio/audio.mp3 ; les reproduire avec src/make_audio.py)
+audio/soundtrack.wav
+audio/soundtrack_stereo.wav
