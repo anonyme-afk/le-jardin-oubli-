@@ -1,0 +1,15 @@
+# Outils téléchargés localement (trop lourds pour le dépôt : voir README pour les réinstaller)
+tools/
+# Rendu intermédiaire
+build/
+frames/
+*.zip
+
+# Fichiers vidéo lourds générés localement (le dépôt garde les sources et la bande-son)
+*.mp4
+
+# Divers
+__pycache__/
+*.pyc
+Thumbs.db
+.DS_Store
