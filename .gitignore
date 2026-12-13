@@ -6,7 +6,7 @@ frames/
 *.zip
 
 # Fichiers vidéo lourds générés localement (le dépôt garde les sources et la bande-son)
-*.mp4
+# (FILM_FINAL.mp4 est livré via le rendu local ; voir README.txt pour le reproduire)
 
 # Divers
 __pycache__/
